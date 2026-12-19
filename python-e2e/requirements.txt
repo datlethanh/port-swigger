@@ -1,0 +1,5 @@
+pytest>=8.0
+pytest-playwright>=0.5.0
+# Optional: automatic retries for the inherently-flaky live-LLM test.
+# Enable by running pytest with `--reruns 2`.
+pytest-rerunfailures>=14.0
